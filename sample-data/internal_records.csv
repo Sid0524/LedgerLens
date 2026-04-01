@@ -1,0 +1,11 @@
+date,description,amount,type
+2024-01-15,ABC Supplies - Invoice #1042,5000.00,DEBIT
+2024-01-17,XYZ Corp Payment Received,12000.00,CREDIT
+2024-01-18,Monthly Office Rent,8500.00,DEBIT
+2024-01-21,Electric & Water Utilities,1250.75,DEBIT
+2024-01-22,Q1 Sales Collection,34000.00,CREDIT
+2024-01-24,January Payroll Run,45000.00,DEBIT
+2024-01-26,Bank Loan Interest,3200.00,DEBIT
+2024-01-28,Marketing Budget Transfer,9800.00,DEBIT
+2024-01-30,Software License Renewal,4750.00,DEBIT
+2024-01-30,Q4 Dividend Distribution,5500.00,CREDIT

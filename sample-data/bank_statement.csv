@@ -1,0 +1,11 @@
+date,description,amount,type
+2024-01-15,Vendor Payment - ABC Supplies,5000.00,DEBIT
+2024-01-16,Customer Receipt - XYZ Corp,12000.00,CREDIT
+2024-01-18,Office Rent Payment,8500.00,DEBIT
+2024-01-20,Utility Bill Payment,1250.75,DEBIT
+2024-01-22,Product Sales Revenue,34000.00,CREDIT
+2024-01-24,Employee Salary Disbursement,45000.00,DEBIT
+2024-01-25,Loan Interest Payment,3200.00,DEBIT
+2024-01-27,Consulting Fee Received,7500.00,CREDIT
+2024-01-29,Insurance Premium,2100.00,DEBIT
+2024-01-30,Dividend Income,5500.00,CREDIT
